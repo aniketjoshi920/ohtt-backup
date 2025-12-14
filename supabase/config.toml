@@ -1,0 +1,16 @@
+project_id = "esinhewhsqlrqkuphljy"
+
+[functions.upload-to-s3]
+verify_jwt = true
+
+[functions.get-premium-video]
+verify_jwt = true
+
+[functions.generate-presigned-upload]
+verify_jwt = true
+
+[functions.trigger-transcode-job]
+verify_jwt = true
+
+[functions.send-video-notification]
+verify_jwt = true
